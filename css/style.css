@@ -17,6 +17,7 @@ font-family: var(--font-site);
     --branco:#fff;
     --hero:#102B36;
     --destaque:#D4F65A;
+    --destaquehover:#d4f65a9d;
     --destaque2:#356021;
     --border:#395660;
     --fundo-escuro:#F3F7F6;
@@ -306,4 +307,8 @@ footer{
 }
 #final>p{
     color: var(--branco);
+}
+.cta:hover{
+    background-color: var(--destaquehover);
+    cursor: pointer;
 }
